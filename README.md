@@ -80,6 +80,8 @@ enrolment token, start the agent on a host, and allow that host for simulation.
 | `ATTACKSIM_DETECTORS` | | The detecting products to read, `siem=URL\|token,runtime=URL\|token` (ADR 0023) |
 | `ATTACKSIM_RUN_COOLDOWN` | `60` | Shortest gap, in seconds, between two runs on the same host |
 | `OPENASY_PRODUCTS` | | The install's other OpenAsy products, for the product switcher |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `ATTACKSIM_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key |
 | `ATTACKSIM_DB` | `/data/attack-simulation.db` | SQLite file (WAL), on the `/data` volume |
 | `ATTACKSIM_METRICS_PORT` | | Serve `/metrics` on this port only (ADR 0026) |

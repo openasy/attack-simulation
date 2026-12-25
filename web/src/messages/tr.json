@@ -8,6 +8,8 @@
     "members": "Üyeler",
     "signIn": "Oturum açma",
     "apiTokens": "API belirteçleri",
+    "auditLog": "Denetim kaydı",
+    "backups": "Yedekler",
     "account": "Hesap",
     "loading": "Yükleniyor",
     "reading": "Kapsam ve çalıştırmalar okunuyor."
@@ -176,6 +178,8 @@
     "account": { "title": "Hesap", "description": "Profiliniz, parolanız ve ikinci etkeniniz." },
     "members": { "title": "Üyeler", "description": "Attack Simulation'a kimler girebilir ve rolleri." },
     "signin": { "title": "Oturum açma", "description": "Yerel hesaplar ve kimlik sağlayıcınız." },
-    "tokens": { "title": "API belirteçleri", "description": "Betikler için belirteçler; her biri tek rol ve bir bitiş tarihiyle." }
+    "tokens": { "title": "API belirteçleri", "description": "Betikler için belirteçler; her biri tek rol ve bir bitiş tarihiyle." },
+    "audit-log": { "title": "Denetim kaydı", "description": "Kim ne yaptı ve ne reddedildi." },
+    "backups": { "title": "Yedekler", "description": "Bu ürünün veritabanı kopyaları ve geri yükleme." }
   }
 }

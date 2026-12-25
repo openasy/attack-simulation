@@ -8,6 +8,8 @@
     "members": "Members",
     "signIn": "Sign-in",
     "apiTokens": "API tokens",
+    "auditLog": "Audit log",
+    "backups": "Backups",
     "account": "Account",
     "loading": "Loading",
     "reading": "Reading coverage and runs."
@@ -176,6 +178,8 @@
     "account": { "title": "Account", "description": "Your profile, password and second factor." },
     "members": { "title": "Members", "description": "Who can sign in to Attack Simulation, and their roles." },
     "signin": { "title": "Sign-in", "description": "Local accounts and your identity provider." },
-    "tokens": { "title": "API tokens", "description": "Tokens for scripts, each with one role and an expiry." }
+    "tokens": { "title": "API tokens", "description": "Tokens for scripts, each with one role and an expiry." },
+    "audit-log": { "title": "Audit log", "description": "Who did what, and what was refused." },
+    "backups": { "title": "Backups", "description": "Copies of this product's database, and how to restore one." }
   }
 }
